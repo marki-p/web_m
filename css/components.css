@@ -1,0 +1,121 @@
+.section-description,
+.hero__description,
+.reminders__description,
+.sync__description,
+.connection__description {
+  font-family: var(--font-light);
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.65;
+  letter-spacing: -0.025em;
+  color: var(--color-text);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-semibold);
+  font-weight: 600;
+  white-space: nowrap;
+  border-radius: var(--border-radius-pill);
+  cursor: pointer;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+  will-change: transform;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn--primary {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding: 15px 30px;
+  font-size: 15px;
+}
+
+.btn--accent {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  padding: 15px 36px;
+  font-size: 15px;
+}
+
+.btn--outline {
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 1.5px solid var(--color-primary);
+  padding: 10px 26px;
+  font-size: 14px;
+}
+
+.btn--outline:hover {
+  background-color: rgba(25, 67, 239, 0.05);
+}
+
+.checklist {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 32px;
+  row-gap: 16px;
+  margin-top: 28px;
+}
+
+.checklist__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--color-heading);
+  font-family: var(--font-semibold);
+  font-weight: 600;
+  transition: transform 0.2s ease;
+}
+
+.checklist__item:hover {
+  transform: translateX(4px);
+}
+
+.checklist__icon {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+}
+
+.icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background-color: var(--color-bg-mint);
+  border-radius: 50%;
+  margin-bottom: 22px;
+  transition: transform 0.3s ease;
+}
+
+.icon-badge:hover {
+  transform: rotate(15deg) scale(1.08);
+}
+
+@media (max-width: 576px) {
+  .section-description,
+  .hero__description,
+  .reminders__description,
+  .sync__description,
+  .connection__description {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .checklist {
+    grid-template-columns: 1fr;
+    row-gap: 12px;
+    margin-top: 20px;
+  }
+}
