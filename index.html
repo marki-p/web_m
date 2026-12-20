@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список фотоапаратів</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <a class="btn" href="index.html">Головна</a> |
+        <a class="btn" href="create.html">Додати фотоапарат</a>
+    </nav>
+    <hr>
+    <p>
+        <input class="btn" type="text" id="searchInput" placeholder="Пошук за назвою">
+        <button class="btn" type="button" id="sortBtn">Сортувати за зумом</button>
+    </p>
+    <div id="camerasList"></div>
+    <hr>
+    <p>Загальний об'єм пам'яті: <b class="btn" id="totalMemory">0</b> МБ</p>
+    <script src="main.js"></script>
+</body>
+</html>
