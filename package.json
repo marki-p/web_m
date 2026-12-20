@@ -11,12 +11,18 @@
   },
   "dependencies": {
     "@reduxjs/toolkit": "^2.5.0",
+    "@tailwindcss/vite": "^4.3.5",
     "axios": "^1.7.9",
+    "clsx": "^2.1.1",
     "formik": "^2.4.6",
+    "framer-motion": "^14.14.0",
+    "lucide-react": "^1.84.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-redux": "^9.2.0",
     "react-router-dom": "^6.28.0",
+    "tailwind-merge": "^3.7.1",
+    "tailwindcss": "^4.3.5",
     "yup": "^1.6.1"
   },
   "devDependencies": {

@@ -153,6 +153,7 @@ const cameras = [
     memory: 64000,
     zoom: 10,
     price: 135000,
+    image: "/images/cameras/camera-1.jpg",
     memoryOptions: [
       { memory: 64000, price: 135000 },
       { memory: 128000, price: 141000 },
@@ -168,6 +169,7 @@ const cameras = [
     memory: 32000,
     zoom: 24,
     price: 78000,
+    image: "/images/cameras/camera-2.jpg",
     memoryOptions: [
       { memory: 32000, price: 78000 },
       { memory: 64000, price: 82000 },
@@ -183,6 +185,7 @@ const cameras = [
     memory: 16000,
     zoom: 8,
     price: 69000,
+    image: "/images/cameras/camera-3.jpg",
     memoryOptions: [
       { memory: 16000, price: 69000 },
       { memory: 32000, price: 72500 },
@@ -198,6 +201,7 @@ const cameras = [
     memory: 32000,
     zoom: 18,
     price: 49000,
+    image: "/images/cameras/camera-4.jpg",
     memoryOptions: [
       { memory: 32000, price: 49000 },
       { memory: 64000, price: 52000 },
@@ -213,6 +217,7 @@ const cameras = [
     memory: 64000,
     zoom: 12,
     price: 62000,
+    image: "/images/cameras/camera-5.jpg",
     memoryOptions: [
       { memory: 64000, price: 62000 },
       { memory: 128000, price: 66000 },
@@ -228,6 +233,7 @@ const cameras = [
     memory: 8000,
     zoom: 8,
     price: 42000,
+    image: "/images/cameras/camera-6.jpg",
     memoryOptions: [
       { memory: 8000, price: 42000 },
       { memory: 16000, price: 44500 },
@@ -243,6 +249,7 @@ const cameras = [
     memory: 64000,
     zoom: 14,
     price: 85000,
+    image: "/images/cameras/camera-7.jpg",
     memoryOptions: [
       { memory: 64000, price: 85000 },
       { memory: 128000, price: 90000 },
@@ -258,6 +265,7 @@ const cameras = [
     memory: 32000,
     zoom: 10,
     price: 54000,
+    image: "/images/cameras/camera-8.jpg",
     memoryOptions: [
       { memory: 32000, price: 54000 },
       { memory: 64000, price: 57500 },

@@ -1,0 +1,85 @@
+{
+  "96f42e2c-89d5-4cec-a2d8-860c93d83902": [
+    {
+      "id": "2",
+      "name": "Nikon Z6 II",
+      "category": "Бездзеркальний",
+      "memory": 32000,
+      "zoom": 24,
+      "price": 78000,
+      "image": "/images/cameras/camera-2.jpg",
+      "memoryOptions": [
+        {
+          "memory": 32000,
+          "price": 78000
+        },
+        {
+          "memory": 64000,
+          "price": 82000
+        },
+        {
+          "memory": 128000,
+          "price": 88000
+        }
+      ],
+      "sensor": "Full Frame BSI CMOS 24.5 Мп",
+      "description": "Універсальний повнокадровий фотоапарат для фото та репортажної зйомки з двома слотами для карт пам'яті.",
+      "cartItemId": "2_32000",
+      "quantity": 3
+    },
+    {
+      "id": "3",
+      "name": "Sony Alpha A7 III",
+      "category": "Бездзеркальний",
+      "memory": 16000,
+      "zoom": 8,
+      "price": 69000,
+      "image": "/images/cameras/camera-3.jpg",
+      "memoryOptions": [
+        {
+          "memory": 16000,
+          "price": 69000
+        },
+        {
+          "memory": 32000,
+          "price": 72500
+        },
+        {
+          "memory": 64000,
+          "price": 77000
+        }
+      ],
+      "sensor": "Full Frame Exmor R CMOS 24.2 Мп",
+      "description": "Надійна камера з винятковим динамічним діапазоном, швидким автофокусом та тривалим часом роботи.",
+      "cartItemId": "3_16000",
+      "quantity": 2
+    },
+    {
+      "id": "8",
+      "name": "Panasonic Lumix GH5",
+      "category": "Бездзеркальний",
+      "memory": 32000,
+      "zoom": 10,
+      "price": 54000,
+      "image": "/images/cameras/camera-8.jpg",
+      "memoryOptions": [
+        {
+          "memory": 32000,
+          "price": 54000
+        },
+        {
+          "memory": 64000,
+          "price": 57500
+        },
+        {
+          "memory": 128000,
+          "price": 62500
+        }
+      ],
+      "sensor": "Micro Four Thirds 20.3 Мп",
+      "description": "Легендарний інструмент для відеографів із необмеженим часом запису відео у форматі 4K 60p.",
+      "cartItemId": "8_32000",
+      "quantity": 1
+    }
+  ]
+}

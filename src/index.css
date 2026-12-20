@@ -1,0 +1,300 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  background-color: #121212;
+  color: #FAFAFA;
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #242424 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #242424;
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #363636;
+}
+
+.ambient-canvas {
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(62, 207, 142, 0.08), transparent 70%),
+    radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 28px 28px;
+  background-position: top center, 0 0;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fade-in-up 150ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes cart-noscope-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.08) rotate(0deg);
+  }
+  24% {
+    opacity: 1;
+    transform: scale(1.07) rotate(720deg);
+  }
+  32% {
+    opacity: 1;
+    transform: scale(0.97) rotate(720deg);
+  }
+  44% {
+    opacity: 1;
+    transform: scale(1.04) rotate(720deg);
+  }
+  58% {
+    opacity: 1;
+    transform: scale(0.99) rotate(720deg);
+  }
+  74% {
+    opacity: 1;
+    transform: scale(1.03) rotate(720deg);
+  }
+  88% {
+    opacity: 1;
+    transform: scale(1) rotate(720deg);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.1) rotate(1440deg);
+  }
+}
+
+@keyframes cart-gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes cart-flash {
+  0% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes cart-screen-shake {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  12% { transform: translate3d(-12px, 8px, 0); }
+  24% { transform: translate3d(12px, -8px, 0); }
+  36% { transform: translate3d(-9px, -5px, 0); }
+  48% { transform: translate3d(9px, 6px, 0); }
+  60% { transform: translate3d(-6px, 4px, 0); }
+  75% { transform: translate3d(5px, -3px, 0); }
+  90% { transform: translate3d(-2px, 2px, 0); }
+}
+
+@keyframes cart-shockwave {
+  0% {
+    opacity: 1;
+    transform: scale(0.12);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(4.8);
+  }
+}
+
+@keyframes cart-rays-spin {
+  from {
+    transform: rotate(0deg) scale(1.25);
+  }
+  to {
+    transform: rotate(360deg) scale(1.25);
+  }
+}
+
+@keyframes cart-rays-spin-reverse {
+  from {
+    transform: rotate(360deg) scale(1.15);
+  }
+  to {
+    transform: rotate(0deg) scale(1.15);
+  }
+}
+
+@keyframes cart-orbit-ring {
+  0% {
+    transform: rotate(0deg) scale(0.95);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.08);
+  }
+  100% {
+    transform: rotate(360deg) scale(0.95);
+  }
+}
+
+@keyframes cart-hype-pop {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.09);
+  }
+}
+
+@keyframes cart-badge-pop {
+  0%, 100% {
+    transform: scale(1) rotate(-3deg);
+  }
+  50% {
+    transform: scale(1.18) rotate(3deg);
+  }
+}
+
+@keyframes cart-bar-countdown {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes cart-noscope-stage2 {
+  0% {
+    opacity: 0;
+    transform: scale(0.08) rotate(0deg);
+  }
+  18% {
+    opacity: 1;
+    transform: scale(1.06) rotate(720deg);
+  }
+  28% {
+    opacity: 1;
+    transform: scale(0.98) rotate(720deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(720deg);
+  }
+}
+
+.cart-noscope-enter {
+  animation: cart-noscope-in 2600ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.cart-noscope-stage2 {
+  animation: cart-noscope-stage2 950ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.cart-gradient-animate {
+  background-size: 300% 300%;
+  animation: cart-gradient-shift 700ms linear infinite;
+}
+
+.cart-flash {
+  animation: cart-flash 380ms ease-out forwards;
+}
+
+.cart-screen-shake {
+  animation: cart-screen-shake 420ms ease-out;
+}
+
+.cart-shockwave {
+  animation: cart-shockwave 720ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.cart-rays-spin {
+  animation: cart-rays-spin 4.5s linear infinite;
+}
+
+.cart-rays-spin-reverse {
+  animation: cart-rays-spin-reverse 3.2s linear infinite;
+}
+
+.cart-orbit-ring {
+  animation: cart-orbit-ring 1.6s linear infinite;
+}
+
+.cart-hype-pop {
+  animation: cart-hype-pop 380ms ease-in-out infinite;
+}
+
+.cart-badge-pop {
+  animation: cart-badge-pop 420ms ease-in-out infinite;
+}
+
+.cart-bar-countdown {
+  animation: cart-bar-countdown 2600ms linear forwards;
+}
+
+.cart-bar-countdown-stage2 {
+  animation: cart-bar-countdown 6500ms linear forwards;
+}
+
+@keyframes runaway-hop {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1, 1);
+  }
+  25% {
+    transform: translate3d(0, -22px, 0) scale(0.88, 1.18);
+  }
+  55% {
+    transform: translate3d(0, 4px, 0) scale(1.14, 0.88);
+  }
+  80% {
+    transform: translate3d(0, -6px, 0) scale(0.97, 1.04);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1, 1);
+  }
+}
+
+.runaway-hop {
+  animation: runaway-hop 460ms cubic-bezier(0.22, 1, 0.36, 1);
+}

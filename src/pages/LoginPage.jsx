@@ -15,7 +15,7 @@ const validationSchema = Yup.object().shape({
     .email("Введено некоректний формат електронної пошти"),
   password: Yup.string()
     .required("Пароль є обов'язковим для заповнення")
-    .min(6, "Пароль повинен містити щонайменше 6 символів")
+    .min(6, "Пароль повинен містити щонайменше 6 символів"),
 });
 
 const LoginPage = () => {
@@ -25,7 +25,7 @@ const LoginPage = () => {
   const formik = useFormik({
     initialValues: {
       email: "",
-      password: ""
+      password: "",
     },
     validationSchema,
     onSubmit: async (values, { setSubmitting }) => {
@@ -33,7 +33,7 @@ const LoginPage = () => {
       try {
         const response = await loginUser({
           email: values.email,
-          password: values.password
+          password: values.password,
         });
         saveAuthUser(response.user.email, response.token);
         navigate("/", { replace: true });
@@ -44,63 +44,99 @@ const LoginPage = () => {
       } finally {
         setSubmitting(false);
       }
-    }
+    },
   });
 
   return (
-    <div>
-      <h2>Вхід до акаунту</h2>
-      <p>Увійдіть, щоб отримати доступ до каталогу фотоапаратів та кошика.</p>
-      <form onSubmit={formik.handleSubmit} noValidate>
-        <fieldset>
-          <legend>Дані для входу</legend>
-          <p>
-            <label htmlFor="email">Електронна пошта: </label>
-            <br />
-            <Input
-              id="email"
-              name="email"
-              type="email"
-              placeholder="client@example.com"
-              value={formik.values.email}
-              onChange={formik.handleChange}
-              onBlur={formik.handleBlur}
-            />
-            {(formik.touched.email || formik.submitCount > 0) && formik.errors.email && (
-              <ErrorMessage error={formik.errors.email} />
-            )}
-          </p>
+    <div className="mx-auto flex min-h-[calc(100vh-14rem)] max-w-md items-center px-4 py-12">
+      <div className="relative w-full">
+        <div className="pointer-events-none absolute -inset-4 rounded-3xl bg-[#3ECF8E]/[0.06] blur-2xl" />
+        <div className="relative overflow-hidden rounded-2xl border border-[#242424] bg-[#171717] p-6 sm:p-8 space-y-6">
+          <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#3ECF8E]/40 to-transparent" />
 
-          <p>
-            <label htmlFor="password">Пароль: </label>
-            <br />
-            <Input
-              id="password"
-              name="password"
-              type="password"
-              placeholder="Мінімум 6 символів"
-              value={formik.values.password}
-              onChange={formik.handleChange}
-              onBlur={formik.handleBlur}
-            />
-            {(formik.touched.password || formik.submitCount > 0) && formik.errors.password && (
-              <ErrorMessage error={formik.errors.password} />
-            )}
-          </p>
+          <div className="space-y-1.5">
+            <h2 className="text-xl font-semibold tracking-tight text-[#FAFAFA]">
+              Вхід
+            </h2>
+            <p className="text-xs leading-relaxed text-[#A0A0A0]">
+              Увійдіть для доступу до каталогу та кошика.
+            </p>
+          </div>
 
-          {serverError && <ErrorMessage error={serverError} />}
+          <form onSubmit={formik.handleSubmit} noValidate className="space-y-4">
+            <div>
+              <label
+                htmlFor="email"
+                className="mb-1.5 block text-xs font-medium text-[#A0A0A0]"
+              >
+                Email
+              </label>
+              <Input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="client@example.com"
+                value={formik.values.email}
+                onChange={formik.handleChange}
+                onBlur={formik.handleBlur}
+                hasError={
+                  (formik.touched.email || formik.submitCount > 0) &&
+                  Boolean(formik.errors.email)
+                }
+              />
+              {(formik.touched.email || formik.submitCount > 0) &&
+                formik.errors.email && (
+                  <ErrorMessage error={formik.errors.email} />
+                )}
+            </div>
 
-          <p>
-            <PrimaryButton type="submit" disabled={formik.isSubmitting}>
-              {formik.isSubmitting ? "Виконується вхід..." : "Увійти"}
+            <div>
+              <label
+                htmlFor="password"
+                className="mb-1.5 block text-xs font-medium text-[#A0A0A0]"
+              >
+                Пароль
+              </label>
+              <Input
+                id="password"
+                name="password"
+                type="password"
+                placeholder="Мінімум 6 символів"
+                value={formik.values.password}
+                onChange={formik.handleChange}
+                onBlur={formik.handleBlur}
+                hasError={
+                  (formik.touched.password || formik.submitCount > 0) &&
+                  Boolean(formik.errors.password)
+                }
+              />
+              {(formik.touched.password || formik.submitCount > 0) &&
+                formik.errors.password && (
+                  <ErrorMessage error={formik.errors.password} />
+                )}
+            </div>
+
+            {serverError && <ErrorMessage error={serverError} />}
+
+            <PrimaryButton
+              type="submit"
+              variant="primary"
+              size="lg"
+              disabled={formik.isSubmitting}
+              className="w-full"
+            >
+              {formik.isSubmitting ? "Вхід..." : "Увійти"}
             </PrimaryButton>
+          </form>
+
+          <p className="border-t border-[#242424] pt-4 text-center text-xs text-[#A0A0A0]">
+            Не маєте облікового запису?{" "}
+            <Link to="/register" className="font-medium text-[#3ECF8E] hover:underline">
+              Зареєструватися
+            </Link>
           </p>
-        </fieldset>
-      </form>
-      <p>
-        Не маєте облікового запису? <Link to="/register">Зареєструватися</Link>
-      </p>
-      <hr />
+        </div>
+      </div>
     </div>
   );
 };

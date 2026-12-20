@@ -8,7 +8,8 @@ import {
 } from "../api/cartService";
 
 const initialState = {
-  items: []
+  items: [],
+  levelUpEvent: null
 };
 
 export const fetchCart = createAsyncThunk("cart/fetchCart", async () => {
@@ -41,6 +42,10 @@ const cartSlice = createSlice({
   reducers: {
     resetCartState: (state) => {
       state.items = [];
+      state.levelUpEvent = null;
+    },
+    dismissLevelUp: (state) => {
+      state.levelUpEvent = null;
     }
   },
   extraReducers: (builder) => {
@@ -50,6 +55,10 @@ const cartSlice = createSlice({
       })
       .addCase(addToCart.fulfilled, (state, action) => {
         state.items = Array.isArray(action.payload) ? action.payload : [];
+        state.levelUpEvent = {
+          id: Date.now(),
+          item: action.meta.arg || null
+        };
       })
       .addCase(removeFromCart.fulfilled, (state, action) => {
         state.items = Array.isArray(action.payload) ? action.payload : [];
@@ -66,6 +75,6 @@ const cartSlice = createSlice({
   }
 });
 
-export const { resetCartState } = cartSlice.actions;
+export const { resetCartState, dismissLevelUp } = cartSlice.actions;
 
 export default cartSlice.reducer;
