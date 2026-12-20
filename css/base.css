@@ -1,0 +1,142 @@
+@font-face {
+  font-family: 'gilroy-light';
+  src: url('../fonts/gilroy-light-webfont.woff2') format('woff2'),
+       url('../fonts/gilroy-light-webfont.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'gilroy-semibold';
+  src: url('../fonts/Gilroy-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'gilroy-extrabold';
+  src: url('../fonts/gilroy-extrabold-webfont.woff2') format('woff2'),
+       url('../fonts/gilroy-extrabold-webfont.woff') format('woff');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --color-primary: #1943EF;
+  --color-accent: #26C296;
+  --color-heading: #000000;
+  --color-text: #73738D;
+  --color-text-dark: #22223b;
+  --color-white: #FFFFFF;
+  --color-bg-card-stack: #FBFBFE;
+  --color-bg-mint: #E9F9F4;
+  --color-border: #E8ECFD;
+  --color-border-card: #ECEEF7;
+
+  --font-light: 'gilroy-light', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-semibold: 'gilroy-semibold', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-bold: 'gilroy-extrabold', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --border-radius-pill: 33px;
+  --border-radius-card: 20px;
+  --border-radius-card-sm: 16px;
+
+  --shadow-card: 0px 4px 18px rgba(0, 0, 0, 0.04);
+  --shadow-card-lg: 0px 15px 40px rgba(0, 0, 0, 0.05);
+  --shadow-input: 0px 8px 30px rgba(0, 0, 0, 0.06);
+
+  --container-width: 80%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-light);
+  background-color: var(--color-white);
+  color: var(--color-text);
+  line-height: 1.5;
+  width: 100%;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button {
+  font: inherit;
+  border: none;
+  background: none;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+strong,
+b {
+  font-family: var(--font-semibold);
+  font-weight: 600;
+}
+
+address {
+  font-style: normal;
+}
+
+small {
+  font-size: inherit;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+
+@media (min-width: 2560px) {
+  .container {
+    max-width: 1440px;
+  }
+}
