@@ -1,0 +1,18 @@
+body {
+    background-image: url(sahur.jpg);
+    font-family: 'Comic Sans MS';
+    color: white;
+}
+a {
+    color: red;
+}
+
+.btn{
+    transition: 0.7s;
+}
+
+.btn:hover {
+    transform: translateX(25px) translateY(-5px) scale(1.5) rotate(15deg);
+    background-color: greenyellow;
+    color: blue;
+}
