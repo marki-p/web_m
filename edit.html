@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Редагувати</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <a class="btn" href="index.html">Індекс</a> |
+        <a class="btn" href="create.html">Створити</a>
+    </nav>
+    <form id="editForm">
+        <p><label>Назва: <input class="btn" type="text" id="name" required></label></p>
+        <p><label>Пам'ять (МБ): <input class="btn" type="number" id="memory" required min="1"></label></p>
+        <p><label>Кратність зуму: <input class="btn" type="number" id="zoom" required min="1"></label></p>
+        <button class="btn" type="submit">Оновити</button>
+    </form>
+    <script src="edit.js"></script>
+</body>
+</html>
